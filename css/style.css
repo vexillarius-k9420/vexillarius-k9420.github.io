@@ -29,7 +29,7 @@ html {
     --header-bg: linear-gradient(to bottom, rgba(10, 10, 10, 0.95), rgba(0, 0, 0, 0.3));
     --border-soft: rgba(0, 0, 0, 0.9);
     --text: #ffffff;
-    --text-muted: #bdbdbd;
+    --text-muted: #cccccc;
     --font-ui: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
     --fs-sm: 0.875rem;
     --space-2: 0.5rem;
