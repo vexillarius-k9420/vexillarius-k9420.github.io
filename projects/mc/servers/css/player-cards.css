@@ -6,7 +6,7 @@
 
 .player-card {
     background: rgba(10, 10, 10, 0.6);
-    border-radius: 16px;
+    border-radius: var(--border-rad-sub);
     overflow: hidden;
     margin: 6px;
 }

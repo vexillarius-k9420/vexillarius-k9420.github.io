@@ -28,6 +28,8 @@ html {
     --surface-2: rgba(38, 73, 40, 0.27);
     --header-bg: linear-gradient(to bottom, rgba(10, 10, 10, 0.95), rgba(0, 0, 0, 0.3));
     --border-soft: rgba(0, 0, 0, 0.9);
+    --border-rad: 6px;
+    --border-rad-sub: 12px;
     --text: #ffffff;
     --text-muted: #cccccc;
     --font-ui: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -36,7 +38,6 @@ html {
     --space-3: 0.75rem;
     --space-4: 1rem;
     --space-5: 1.5rem;
-    --r-md: 6px;
     --container: 1280px;
     --gutter: var(--space-5);
     --header-h: 55px;
@@ -100,13 +101,13 @@ html {
         backdrop-filter: blur(6px);
         padding: 16px;
         margin: 10px;
-        border-radius: 10px;
+        border-radius: var(--border-rad);
         border: 1px solid var(--border-soft);
     }
     .sub_panel {
         background-color: rgba(10, 10, 10, 0.3);
         margin: 6px;
-        border-radius: 10px;
+        border-radius: var(--border-rad-sub);
         border: 1px solid var(--border-soft);
     }
 
@@ -152,7 +153,7 @@ html {
 
     .nav_link {
         padding: var(--space-2) var(--space-3);
-        border-radius: var(--r-md);
+        border-radius: var(--border-rad);
         font-size: var(--fs-sm);
         font-weight: 500;
         color: var(--text-muted);
@@ -179,7 +180,7 @@ html {
         color: var(--text-muted);
         font-size: 100%;
         background-color: rgba(10, 10, 10, 0.6);
-        border-radius: 16px;
+        border-radius: var(--border-rad-sub);
         margin: 6px;
         padding: 12px;
         transition: background-color var(--dur), color var(--dur);
