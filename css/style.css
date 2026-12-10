@@ -27,6 +27,7 @@ html {
     font-size: 110%;
     --surface-2: rgba(38, 73, 40, 0.27);
     --header-bg: linear-gradient(to bottom, rgba(10, 10, 10, 0.95), rgba(0, 0, 0, 0.3));
+    --footer-bg: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgb(25, 25, 25), rgb(0, 0, 0));
     --border-soft: rgba(0, 0, 0, 0.9);
     --border-rad: 6px;
     --border-rad-sub: 12px;
@@ -148,6 +149,21 @@ html {
         height: 100%;
         display: flex;
         align-items: center;
+        gap: var(--space-4);
+    }
+
+    .footer {
+        height: 190px;
+        width: 100%;
+        padding: 26px;
+        background: var(--footer-bg);
+        backdrop-filter: blur(4px);
+        border-top: 1px solid var(--border-soft);
+    }
+
+    .footer_inner {
+        font-size: 80%;
+        display: flex;
         gap: var(--space-4);
     }
 
