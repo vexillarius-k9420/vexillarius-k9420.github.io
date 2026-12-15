@@ -45,6 +45,9 @@ html {
     --dur-fast: 120ms;
     --dur: 200ms;
 
+    --q-bg: rgba(150, 220, 150, 0.1);
+    --q-br: rgb(120, 220, 120);
+
     --bg: url(../images/checkers_grey.png);
     --bg-c: #418141;
     --bg-w: 800px;
@@ -122,19 +125,45 @@ html {
         border-radius: 5px;
     }
 
+    .quote {
+        background-color: var(--q-bg);
+        border-radius: var(--border-rad);
+        border-left: 3px solid var(--q-br);
+        margin: 4px 0;
+        padding: 4px 6px;
+    }
+
+    .chapter {
+        background: linear-gradient(to left, rgba(0,0,0,0), rgba(10, 10, 10, 0.6), rgba(0,0,0,0));
+        display: flex;
+        padding: 3px;
+        align-items: center;
+        text-align: center;
+    }
+    .chapter > * {
+        margin: 0 auto;
+    }
+
+    .endend {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+    }
+
+
+    .column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-2);
+    }
+
     .blur {
-        filter: opacity(0.1);
-        scale: 5% 5%;
-        height: 1px;
-        transition:
-                filter var(--dur),
-                scale var(--dur),
-                height var(--dur);
+        filter: blur(3px);
+        transition: filter var(--dur)
     }
     .blur:hover {
-        filter: opacity(1);
-        scale: 100% 100%;
-        height: 100%;
+        filter: blur(0);
     }
     
     
@@ -188,7 +217,7 @@ html {
 
 
     a {
-        color: inherit;
+        color: #7fff7f;
         text-decoration: none;
     }
 
@@ -201,7 +230,7 @@ html {
         background-color: rgba(10, 10, 10, 0.6);
         border-radius: var(--border-rad-sub);
         margin: 6px;
-        padding: 12px;
+        padding: 8px;
         transition: background-color var(--dur), color var(--dur);
     }
     .link:hover {
