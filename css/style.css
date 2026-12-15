@@ -4,7 +4,7 @@
             background-position-x: 0;
         }
         to {
-            background-position-x: 4320px;
+            background-position-x: var(--bg-w);
         }
     }
 
@@ -13,7 +13,7 @@
             background-position: 0 0;
         }
         to {
-            background-position: 800px 800px;
+            background-position: var(--bg-w) var(--bg-h);
         }
     }
 
@@ -45,7 +45,10 @@ html {
     --dur-fast: 120ms;
     --dur: 200ms;
 
-    --checkers: url(../images/checkers_grey.png);
+    --bg: url(../images/checkers_grey.png);
+    --bg-c: #418141;
+    --bg-w: 800px;
+    --bg-h: 800px;
 
 
 
@@ -92,8 +95,8 @@ html {
     }
 
     .backgrounds {
-        background: #4d8542 var(--checkers);
-        animation: diagscroll 40s linear infinite reverse;
+        background: var(--bg-c) var(--bg);
+        animation: diagscroll 50s linear infinite reverse;
         background-blend-mode: multiply;
     }
 
