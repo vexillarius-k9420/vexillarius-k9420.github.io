@@ -237,9 +237,7 @@ html {
         background-color: rgba(20, 20, 20, 1);
         color: var(--text);
     }
-    .link img {
-        border-radius: 15%;
-    }
+
 
 
     .flex-auto {
@@ -255,7 +253,7 @@ html {
         align-items: center;
     }
 
-    h2 img {
+    img {
         border-radius: 15%;
     }
 
